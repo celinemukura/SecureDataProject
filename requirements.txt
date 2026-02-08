@@ -1,0 +1,11 @@
+- Python 3.x
+- pandas
+- cryptography
+- openpyxl
+- matplotlib  (for charts)
+
+Python packages the project uses:
+- pandas
+- cryptography
+- openpyxl
+- matplotlib
